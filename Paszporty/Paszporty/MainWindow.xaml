@@ -1,0 +1,50 @@
+﻿<Window x:Class="Paszporty.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Paszporty"
+        mc:Ignorable="d"
+        Title="Wprowadzenie danych do paszportu. Wykonał: Daniil Bilenko" Height="450" Width="800">
+    <Grid Background ="CadetBlue">
+
+        <TextBlock Text="Numer" Margin="50,96,710,320">
+        </TextBlock>
+
+        <TextBlock Text="Imie" Margin="50,136,710,277">
+        </TextBlock>
+
+        <TextBlock Text="Nazwisko" Margin="36,172,705,244">
+        </TextBlock>
+        <StackPanel Margin="105,96,404,217">
+            <TextBox x:Name="PoleNumer" Margin="0,0,0,20" Background="Azure" LostFocus="PoleNumer_LostFocus_1"/>
+
+            <TextBox x:Name="Imie" Margin="0,0,0,20" Background="Azure" />
+
+            <TextBox x:Name="Nazwisko" Background="Azure"/>
+
+
+        </StackPanel>
+
+
+        <GroupBox Header="Kolor Oczu" Margin="36,237,475,68">
+
+            <StackPanel>
+                <RadioButton x:Name="radionieb" Content="niebieskie" Margin="5,8,0,16" IsChecked="True"/>
+                <RadioButton x:Name="radioziel" Content="zielone" Margin="5,0,0,16"/>
+
+                <RadioButton x:Name="radionpiw" Content="piwne" Margin="5,0,0,0"/>
+
+            </StackPanel>
+
+        </GroupBox>
+
+        <Image x:Name="PersonImage" Source="/Assets/000-zdjecie.jpg" Height="180" Margin="119,67,-119,187"></Image>
+
+        <Image x:Name="OdciskImage" Source="/Assets/000-odcisk.jpg" Height="180" Margin="285,67,-285,187"></Image>
+
+        <Button x:Name="ConfirmButton" Click="ConfirmButton_Click" Content="OK" Margin="441,302,84,92" Background="Azure"/>
+
+
+    </Grid>
+</Window>
